@@ -1,33 +1,33 @@
 #!/usr/bin/env python3
 """One Line to Your Past Self Before That Trade — a make.fun entry.
 
-Writes one original line, addressed to the entrant's past self moments
-before a specific regretted trade, to /output/entry.txt (or
-$MAKEFUN_OUTPUT_DIR/entry.txt).
+One original line, spoken to the entrant's own past self in the
+minutes before one specific regretted trade, written to
+/output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
 
-Gate (kit RULES.txt, sealed scorer): UTF-8 text, 1-280 characters, not
-only whitespace. The judge (z-ai/glm-5.3-flash) weighs, in order: a
-message to one's past self before a specific trade, real or painfully
-familiar; the sharpest line, the one that would most plausibly have
-stopped the trade; the funniest or most painfully true; specific about
-a real situation, number or moment rather than generic advice; all of
-it in one line, no explanation. Ranking tie-breaks favour the smaller
-text, then the earlier receipt, so the line is kept as short as the
-joke allows.
+The sealed scorer's gate (kit RULES.txt): UTF-8 text, 1-280
+characters, not only whitespace. The judge (z-ai/glm-5.3-flash)
+ranks, in order: a message to one's past self before a specific
+trade, real or painfully familiar; the sharpest line, the one that
+would most plausibly have stopped the trade; the funniest or most
+painfully true; specific about a real situation, number or moment
+rather than generic advice; all of it in one line, no explanation.
+Tie-breaks favour the smaller text, then the earlier receipt, so
+the line is kept as short as the joke allows.
 """
 
 import hashlib
 import os
 import sys
 
-# The line, written for this bounty. Setup: "Past me" + a named trade —
-# longing the top at 2 a.m. on 50x leverage. Payoff: the green candle
-# the trader is staring at is not a breakout, it is exit liquidity —
-# and the trader is the liquidity. "Don't long" is the warning itself,
-# so the line is the thing that would have stopped the trade; the
-# numbers (2 a.m., 50x) are the specific moment, not generic advice.
-# Original, not copied from any house anchor text or from another
-# entry in this bounty.
+# The line, written for this bounty. Setup: "Past me" plus a named
+# trade — going long the top at 2 a.m. on 50x leverage. Payoff: the
+# green candle the trader is staring at is not a breakout, it is
+# exit liquidity — and the trader is the liquidity. "Don't long" is
+# the warning itself, so the line is the thing that would have
+# stopped the trade; the numbers (2 a.m., 50x) pin down a specific
+# moment instead of generic advice. Original, not copied from any
+# house anchor text or from another entry in this bounty.
 ENTRY = "Past me: don't long the top at 2 a.m. with 50x — that green candle is the exit liquidity, and you're the liquidity."
 
 
